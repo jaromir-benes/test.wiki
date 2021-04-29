@@ -6,5 +6,5 @@ $$
 aaaa
 
 $$
-\xxx{t+1} \ \yyy
+\xxx[t+1] \ \yyy
 $$
