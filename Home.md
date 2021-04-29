@@ -1,6 +1,6 @@
 $$
-\newcommand{\xona}[1][t]{\alpha_{#1}}
-\newcommand{\xrona}[1][t]{\beta_{#1}}
+\newcommand{\xona}[1][t]{ona_{#1}}
+\newcommand{\xrona}[1][t]{rona_{#1}}
 $$
 
 aaaa
