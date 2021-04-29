@@ -1,6 +1,6 @@
 $$
-\newcommand{\xona}[1]{{ona}_{#1}}
-\newcommand{\xrona}[1]{rona_{#1}}
+\newcommand{\xona}{{ona}_{1}}
+\newcommand{\xrona}{rona_{1}}
 \newcommand{\xy}{\mathit{y}}
 $$
 
