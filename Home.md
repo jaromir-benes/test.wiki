@@ -9,5 +9,5 @@ $$
 aaaa
 
 $$
-\xona \ \alpha
+\xona \ \xrona \ \alpha
 $$
