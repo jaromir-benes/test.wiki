@@ -3,6 +3,12 @@ $$
 \newcommand{\xrona}[1][t]{rona_{#1}}
 $$
 
+
+| xxx | yyy |
+|-----|-----|
+| 111 | 222 |
+
+
 aaaa
 
 $$
