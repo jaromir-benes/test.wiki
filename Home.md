@@ -1,9 +1,10 @@
 $$
-\newcommand{\xona}[1][t]{{ona}_{#1}}\newcommand{\xrona}[1][t]{{rona}_{#1}}
+\newcommand{\xxx}{\alpha}
+\newcommand{\yyy}{\beta}
 $$
 
 aaaa
 
 $$
-\xona \ \xrona \ \alpha
+\xxx \ \yyy
 $$
