@@ -1,10 +1,11 @@
 $$
-\newcommand{\xxx}{\alpha+\sqrt{2}}
+\newcommand{\xona}[1][t]{{ona}_{#1}}
+\newcommand{\xrona}[1][t]{rona_{#1}}
+\newcommand{\xy}{\mathit{y}}
 $$
 
 aaaa
 
 $$
-\xxx
+\xona \ \xrona \ \xy
 $$
-
