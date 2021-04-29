@@ -1,9 +1,9 @@
 $$
-\newcommand{\xona}[1]{{ona}_{#1}}
+\newcommand{\xona}[1][t]{{ona}_{#1}}
 $$
 
 aaaa
 
 $$
-\xona{t} \ \alpha
+\xona \ \alpha
 $$
