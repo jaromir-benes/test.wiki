@@ -6,5 +6,5 @@ $$
 aaaa
 
 $$
-\xxx \ \yyy
+\xxx{t+1} \ \yyy
 $$
