@@ -1,5 +1,5 @@
 $$
-\newcommand{\xona}[1][t]{ona_{#1}}
+\newcommand{\xona}[1][t]{{ona}_{#1}}
 \newcommand{\xrona}[1][t]{rona_{#1}}
 $$
 
